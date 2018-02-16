@@ -1,10 +1,9 @@
 - Generates random world with set dimensions:
     1. Starts with empty cells;
-    2. Starts with empty cells;
-    3. Generates height map;
-    4. Decides sea level and fills lower regions with water;
-    5. Create biomes based on height map;
-    6. Generate the initial population.
+    2. Generates height map;
+    3. Decides sea level and fills lower regions with water;
+    4. Create biomes based on height map;
+    5. Generate the initial population.
 
 - Environment units:
     - Continents (random polygon based on height map);
