@@ -23,7 +23,7 @@
 		
 - Pick random names etc. from files (CSV, TXT, whatever);
 	
-- Wars based on dice rolls with modifiers (offensive, defensive bonuses, border terrain, technology);
+- Wars based on dice rolls with modifiers (offensive, defensive bonuses, border terrain, technology):
     - Wars divided into several steps (battles, sieges).
 	
 - All AI make decisions at the same time (threaded), then the outcomes are calculated before the next step happens;
