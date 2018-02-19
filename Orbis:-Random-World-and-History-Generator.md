@@ -8,7 +8,7 @@
 - Environment units:
     - Continents (random polygon based on height map);
         - Biomes (random polygon);
-            - Cells (octagon; holds modifiers based on biome; has values for food, population etc.; local resources).
+            - Cells (hexagons; holds modifiers based on biome; has values for food, population etc.; local resources).
 
 - Simulates the history of this world for a set period of time:
     - a file with nice sentences that describe the history of the world.
