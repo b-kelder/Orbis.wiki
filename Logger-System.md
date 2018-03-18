@@ -1,19 +1,32 @@
 # Components
-## Objects
-* **Class**: Log (holds the item to log, type and timestamp)
-* **Class**: Logger (used to create logs)
-* **Class**: LogWriter (used to export logs)
-* **Class**: Writer (export handlers: TextFileWriter/XMLFileWriter)
-* **Interface**: ILogWriter (interface used for export handlers)
-* **AbstractClass**: DeviceWriterHelper (helper to writer to device of user)
-## Namespaces
-* All components of the logger are in the root namespace "Events"
-* All helpers are in the "Orbis.Events.Helpers" namespace
-* All writers (including ILogWriter ) are in the "Orbis.Events.Writers" namespace
+* **Log**
+  * **Objective**: holds the item to log, type and timestamp
+  * **Type**: class
+  * **Namespace**: Orbis.Events
+* **Logger**
+  * **Objective**: used to create logs
+  * **Type**: class
+  * **Namespace**: Orbis.Events
+* **LogWriter**
+  * **Objective**: used to export logs
+  * **Type**: class
+  * **Namespace**: Orbis.Events
+* **Writer**
+  * **Objective**: export handlers: TextFileWriter/XMLFileWriter
+  * **Type**: class
+  * **Namespace**: Orbis.Events.Writers
+* **ILogWriter**
+  * **Objective**: interface used for export handlers
+  * **Type**: interface
+  * **Namespace**: Orbis.Events.Writers
+* **DeviceWriterHelper**
+  * **Objective**: helper to writer to device of user
+  * **Type**: Abstract class
+  * **Namespace**: Orbis.Events.Helpers
 
 # Export Handler
 This system supports the usage of custom export handlers to create your own export logic
-## Usage
+
 1. Create an object which uses the "ILogWriter" interface
 2. For actions that require the writing to the device of the user, the DeviceWriterHelper can be used
 3. Create your own export log within the "Write" method
