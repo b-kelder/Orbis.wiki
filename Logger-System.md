@@ -29,8 +29,9 @@ This system supports the usage of custom export handlers to create your own expo
 
 1. Create an object which uses the "ILogWriter" interface
 2. For actions that require the writing to the device of the user, the DeviceWriterHelper can be used
-3. Create your own export log within the "Write" method
-4. Add your export handler to the LogWriter  
+3. Create your own export logic
+4. Use the interface method "void Write(List<Log> logs);" to perform the export
+5. Add your export handler to the LogWriter  
 `Events.LogWriter logWriter = new Events.LogWriter();`  
 `logWriter.AddWriter(yourExportWriter);`
 
