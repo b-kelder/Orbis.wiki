@@ -1,7 +1,7 @@
 # Values used for logic (sometimes)
-* tile size (diameter): 1000m  
-* seasons don't exist; years do. Starting date (january 2166)  
-* genders don't exist
+* Tile size (diameter): 1000m  
+* Seasons don't exist; years do. Starting date (january 2166)  
+* Genders don't exist
 
 |X|Item|X|Item|
 |---|---|---|---|
